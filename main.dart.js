@@ -112562,7 +112562,7 @@ return A.i(m.us("panel-surum.txt"),$async$v4)
 case 7:i=b
 l=i==null?null:J.b9N(i)
 if(l!=null){i=A.c8("^[0-9]{8}-[0-9]{6}$",!0,!1)
-i=!i.b.test(l)||l==="20261231-152338"}else i=!0
+i=!i.b.test(l)||l==="20261231-153627"}else i=!0
 if(i){n=[1]
 s=5
 break}s=8
@@ -113521,14 +113521,16 @@ A.b2Q.prototype={
 $1(a){return a*3.141592653589793/180},
 $S:1}
 A.aJj.prototype={
-a83(a){var s,r,q=t.N,p=A.v(q,t.nf)
-if(a)p.l(0,"uydu",A.W(["type","raster","tiles",A.b(["https://api.tomtom.com/map/1/tile/sat/main/{z}/{x}/{y}.jpg?key=6NST3zxQOJO3minzMjELsvSuGs3mW7Sv"],t.s),"tileSize",256,"maxzoom",19],q,t.K))
-s=t.K
-p.l(0,"tomtom",A.W(["type","raster","tiles",A.b(["https://api.tomtom.com/map/1/tile/"+(a?"hybrid":"basic")+"/main/{z}/{x}/{y}.png?tileSize=512&key=6NST3zxQOJO3minzMjELsvSuGs3mW7Sv"],t.s),"tileSize",512,"maxzoom",22,"attribution",'<a href="https://www.tomtom.com">\xa9 TomTom</a>'],q,s))
+a83(a){var s,r,q,p=t.N,o=A.v(p,t.nf)
+if(a)o.l(0,"uydu",A.W(["type","raster","tiles",A.b(["https://api.tomtom.com/map/1/tile/sat/main/{z}/{x}/{y}.jpg?key=6NST3zxQOJO3minzMjELsvSuGs3mW7Sv"],t.s),"tileSize",256,"maxzoom",19],p,t.K))
+s=A.b(["https://api.tomtom.com/map/1/tile/"+(a?"hybrid":"basic")+"/main/{z}/{x}/{y}.png?tileSize=512&key=6NST3zxQOJO3minzMjELsvSuGs3mW7Sv"],t.s)
+r=a?512:256
+q=t.K
+o.l(0,"tomtom",A.W(["type","raster","tiles",s,"tileSize",r,"maxzoom",22,"attribution",'<a href="https://www.tomtom.com">\xa9 TomTom</a>'],p,q))
 r=A.b([],t.m0)
-if(a)r.push(A.W(["id","uydu","type","raster","source","uydu"],q,q))
-r.push(A.W(["id","tomtom","type","raster","source","tomtom"],q,q))
-return B.ao.vl(A.W(["version",8,"glyphs","https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf","sources",p,"layers",r],q,s),null)},
+if(a)r.push(A.W(["id","uydu","type","raster","source","uydu"],p,p))
+r.push(A.W(["id","tomtom","type","raster","source","tomtom"],p,p))
+return B.ao.vl(A.W(["version",8,"glyphs","https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf","sources",o,"layers",r],p,q),null)},
 Mj(a,b,c){return this.aYb(a,b,c)},
 aYb(a,b,c){var s=0,r=A.r(t.y),q,p=2,o=[],n,m,l,k,j,i,h,g
 var $async$Mj=A.t(function(d,e){if(d===1){o.push(e)
