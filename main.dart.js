@@ -39116,7 +39116,9 @@ switch(b.f){case"gps":s="Konum (GPS) kapal\u0131"
 break
 case"izin":s="Konum izni yok"
 break
-default:s=b.r?"Ba\u011flant\u0131 yok":null
+default:if(b.r){s=b.w
+s=!(s!=null&&s.d==null)}else s=!1
+s=s?"Ba\u011flant\u0131 yok":null
 break}return s},
 bDS(a,b){var s,r=new A.bC(Date.now(),0,!1).fe(b).a,q=B.b.bD(r,6e7)
 if(q<1)return"az \xf6nce"
@@ -110581,13 +110583,15 @@ else{s=A.iX(J.iH(r,new A.aTE(s)))
 s=s==null?p:s.c}if(s!=null)o.push(s)}n=A.a2(c.b,p,p,p,p,p,p,p)
 o=o.length===0?"\u015eu an kimse yok":"Burada: "+B.c.cp(o,", ")
 return A.ot(!1,p,p,p,!0,p,p,!0,p,B.Yw,p,p,p,p,new A.aTF(q,c),!1,p,p,p,p,A.a2(""+c.e+" m \xb7 "+o,p,p,p,p,p,p,p),p,n,p,A.hp(p,p,p,B.Yx,p,p,p,new A.aTG(q,c),p,p,p,"Yeri d\xfczenle"),p)},
-auf(a,b){var s,r,q=b.w
+auf(a,b){var s,r,q,p=b.w
 if(!b.e)return"Payla\u015f\u0131m kapal\u0131"
-if(q==null)return"Hen\xfcz konum yok"
-s="Son g\xf6r\xfclme: "+A.bDS(a,q.c)
-r=q.d
-if(r!=null){s+=" \xb7 "+("\u015earj %"+A.k(r))
-if(q.e===!0)s+=" (\u015farj oluyor)"}return s},
+if(p==null)return"Hen\xfcz konum yok"
+s="Son g\xf6r\xfclme: "+A.bDS(a,p.c)
+r=p.d
+q=r==null
+if(q)return"Web panelinden \xb7 "+s
+if(!q){s+=" \xb7 "+("\u015earj %"+A.k(r))
+if(p.e===!0)s+=" (\u015farj oluyor)"}return s},
 Bj(a,b){return this.aBW(a,b)},
 aBV(a){return this.Bj(a,!1)},
 aBW(a,b){var s=0,r=A.u(t.H),q,p=2,o=[],n=[],m=this,l,k,j,i,h,g,f,e
@@ -111691,7 +111695,7 @@ return A.j(m.ug("panel-surum.txt"),$async$v_)
 case 7:i=b
 l=i==null?null:J.b8J(i)
 if(l!=null){i=A.c8("^[0-9]{8}-[0-9]{6}$",!0,!1)
-i=!i.b.test(l)||l==="20261210-172341"}else i=!0
+i=!i.b.test(l)||l==="20261231-085548"}else i=!0
 if(i){n=[1]
 s=5
 break}s=8
